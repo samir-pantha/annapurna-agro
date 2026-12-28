@@ -1,0 +1,66 @@
+# Deny direct access to sensitive file types
+<FilesMatch "\.(sql|log|txt|ini|sh)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Allow all admin PHP pages
+<Files "index.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "login.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "logout.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "about.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "alerts.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "contacts.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "gallery.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "leadership.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "news.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "notices.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "password.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "products.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "settings.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+<Files "technical.php">
+    Order Deny,Allow
+    Allow from all
+</Files>
+
+# Prevent directory listing
+Options -Indexes

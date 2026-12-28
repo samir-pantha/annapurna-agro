@@ -1,0 +1,5 @@
+# Deny direct access to includes
+<FilesMatch "\.(php|sql|log|txt|ini|sh)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
